@@ -1,0 +1,25 @@
+{
+  "_not": "Uydurma firma. Gerçek bir şirketle ilgisi yoktur; yalnızca demo ve test içindir.",
+  "unvan": "Örnek Medikal Ürünler Ltd. Şti.",
+  "kurulus_yili": 2012,
+  "merkez_il": "Ankara",
+  "hizmet_verilen_iller": ["Ankara", "İstanbul", "Kayseri", "Eskişehir", "Kırşehir"],
+  "faaliyet_alanlari": [
+    "tıbbi cihaz ve demirbaş malzeme satışı",
+    "tıbbi sarf malzemesi satışı",
+    "laboratuvar cihazı kurulumu ve bakım-onarım",
+    "hastane mobilyası"
+  ],
+  "yapmadigi_isler": ["inşaat ve yapım işleri", "bilişim yazılımı", "gıda", "araç kiralama", "taşınmaz satın alma"],
+  "is_deneyim_belgeleri": [
+    {"konu": "Ameliyathane cihazları alımı ve kurulumu", "idare": "Örnek şehir hastanesi", "yil": 2024, "tutar_tl": 27000000},
+    {"konu": "Yoğun bakım monitörü ve ventilatör alımı", "idare": "Örnek devlet hastanesi", "yil": 2023, "tutar_tl": 15500000}
+  ],
+  "mali_durum": {
+    "son_3_yil_ciro_tl": {"2023": 72000000, "2024": 88000000, "2025": 97000000},
+    "banka_referans_mektubu_alinabilir_tl": 20000000,
+    "gecici_teminat_kapasitesi_tl": 6000000
+  },
+  "belgeler": ["ISO 9001", "ISO 13485", "ÜTS (Ürün Takip Sistemi) kaydı", "Yetkili servis belgesi", "CE belgeli ürün portföyü"],
+  "personel": {"toplam": 64, "biyomedikal": 18, "satis": 22, "servis": 24}
+}

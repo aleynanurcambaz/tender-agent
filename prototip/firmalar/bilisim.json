@@ -1,0 +1,27 @@
+{
+  "_not": "Uydurma firma. Gerçek bir şirketle ilgisi yoktur; yalnızca demo ve test içindir.",
+  "unvan": "Örnek Bilişim Teknolojileri Ltd. Şti.",
+  "kurulus_yili": 2015,
+  "merkez_il": "Ankara",
+  "hizmet_verilen_iller": ["Ankara", "İstanbul", "Konya", "Eskişehir", "Kırıkkale"],
+  "faaliyet_alanlari": [
+    "bilgisayar, sunucu ve ağ donanımı satışı ve kurulumu",
+    "yazılım lisansı satışı ve bakım-destek",
+    "kurumsal yazılım geliştirme ve entegrasyon",
+    "bilgi işlem merkezi işletme ve teknik destek personeli hizmeti",
+    "kart, ödeme ve otomasyon sistemleri entegrasyonu"
+  ],
+  "yapmadigi_isler": ["inşaat ve yapım işleri", "tıbbi cihaz", "gıda", "araç kiralama", "temizlik ve güvenlik hizmeti"],
+  "is_deneyim_belgeleri": [
+    {"konu": "Belediye bilgi işlem altyapısı yenileme (sunucu, ağ, lisans)", "idare": "Örnek ilçe belediyesi", "yil": 2024, "tutar_tl": 18500000},
+    {"konu": "Hastane bilgi yönetim sistemi entegrasyonu ve 3 yıllık destek", "idare": "Örnek devlet hastanesi", "yil": 2023, "tutar_tl": 9200000},
+    {"konu": "Kurumsal yazılım lisansı satışı ve bakım", "idare": "Örnek üniversite", "yil": 2025, "tutar_tl": 6400000}
+  ],
+  "mali_durum": {
+    "son_3_yil_ciro_tl": {"2023": 41000000, "2024": 56000000, "2025": 63000000},
+    "banka_referans_mektubu_alinabilir_tl": 15000000,
+    "gecici_teminat_kapasitesi_tl": 4000000
+  },
+  "belgeler": ["ISO 9001", "ISO 27001", "TSE Hizmet Yeterlilik Belgesi (bilgisayar)", "Yetkili satıcı belgesi (iki büyük sunucu üreticisi)"],
+  "personel": {"toplam": 48, "yazilim": 20, "sistem_ag": 14, "destek": 14}
+}

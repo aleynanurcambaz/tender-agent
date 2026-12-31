@@ -1,0 +1,8 @@
+# Arayüz teması: sunumdaki lacivert-mor tonla aynı tek vurgu rengi.
+[theme]
+base = "light"
+primaryColor = "#4b3fa8"
+backgroundColor = "#fbfbfa"
+secondaryBackgroundColor = "#f2f1ee"
+textColor = "#1d1b26"
+baseRadius = "0.5rem"
